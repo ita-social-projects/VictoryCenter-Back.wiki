@@ -42,15 +42,16 @@ Implementation options for website localization (content translation).
 * The expert recommends proceeding with **Strategy 1** (translation service integration with admin review).
 * MongoDB or another NoSQL database may be used to store translated content for better scalability and content management.
 
-**Date:** 18 Sept 2025
-**Participants:** Experts, Development Team, BA, designers
+
 
 ---
 
 ### Topic
 
-Architecture of Localization feature
+### Architecture of Localization feature
 
 ---
+**Date:** 18 Sept 2025
+**Participants:** Experts, Development Team, BA, designers
 
 ### Architecture Description
