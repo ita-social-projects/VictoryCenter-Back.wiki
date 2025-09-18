@@ -47,7 +47,7 @@ Implementation options for website localization (content translation).
 ---
 Date: 18 Sept 2025
 Participants: Experts, Development Team, BA, designers
----
+
 This document describes overall approaches and implementation essentials.
 
 It tells about:
@@ -62,7 +62,7 @@ It tells about:
 - Static localization – localization of the static content, that doesn’t change over time and is embedded into the page. 
 - Dynamic localization – localization of the dynamic content, that can be edited by the admin, hence can be changed over time. 
 
-### Architecture 
+**Architecture**
 
 ---
 Architecture overview
