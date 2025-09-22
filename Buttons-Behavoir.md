@@ -12,3 +12,15 @@
 
 2. When an Admin clicks on the icon, the system should clean up the corresponding field
 <img width="474" height="73" alt="image" src="https://github.com/user-attachments/assets/d0cf29d4-3b33-4b5b-b6f1-1bf7e0ff9010" />
+
+# X button
+
+1. When an Admin clicks on the "X" button and all fields in the modal window are empty the system should close the modal window 
+2. When an Admin clicks on the "X" button and at least one field in the modal window is not empty the system should display a confirmation pop-up "Зміни будуть втрачені. Бажаєте продовжити?" 
+2.1 if an Admin clicks on the "ТАК" button the system:
+- closes the confirmation pop-up, 
+- closes  the modal window, 
+- doesn't save inputs
+2.2 if an Admin clicks on the "НІ" button the system:
+- closes the confirmation pop-up
+- keeps opened the modal window  with all previously filled-in fields preserved
