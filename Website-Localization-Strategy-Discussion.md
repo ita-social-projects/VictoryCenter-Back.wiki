@@ -115,3 +115,13 @@ Those ideas are related not only to the UI and UX parts, but also to the overall
 **Translation generator service**
 This will be implemented later. 
 
+### Visitor interface localization approach (English language)
+---
+1. The header should display the “Мова” field matching the mock-up.
+2. The field type should be a drop-down list
+3. If a visitor is located in Ukraine, the system should present web-site in UA language. The drop-down should display UA item
+4. If a visitor is located out of Ukraine, the system should present web-site in ENG language. The drop-down should display ENG item pages
+5. When a user clicks on the language drop-down field, the system should display the following list items:- UA- EN
+6. When a user clicks on the “EN” item, the system should display the page content in English
+7. When a user clicks on the “UA” item, the system should display the page content in Ukrainian
+8. When a user switches between pages, the system should retain the selected language in the language drop-down field
