@@ -7,10 +7,9 @@
 
 1.2. focuses on a text field and the field is not empty
 
+2. When an Admin loses a focus on a field and the field is not empty, system shouldn't display the icon Image in the field.
 
-1.3. loses a focus on a text field and the text field is not empty
-
-2. When an Admin clicks on the icon, the system should clean up the corresponding field
+3. When an Admin clicks on the icon, the system should clean up the corresponding field
 <img width="474" height="73" alt="image" src="https://github.com/user-attachments/assets/d0cf29d4-3b33-4b5b-b6f1-1bf7e0ff9010" />
 
 # X button
