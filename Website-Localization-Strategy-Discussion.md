@@ -125,3 +125,4 @@ This will be implemented later.
 6. When a user clicks on the “EN” item, the system should display the page content in English
 7. When a user clicks on the “UA” item, the system should display the page content in Ukrainian
 8. When a user switches between pages, the system should retain the selected language in the language drop-down field
+9. The English version of the page must mirror the layout, structure, and design of the default (Ukrainian) version
