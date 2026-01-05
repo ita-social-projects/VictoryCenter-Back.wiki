@@ -25,7 +25,7 @@ By adjusting the crop area before saving, the admin can avoid stretched, cut-off
 - The system uploads the full (uncropped) original image to the media icon.
 - No cropped image is saved in the system.
 - The system displays the warning message (matching mock-up):
-"Зображення завелике. Це може вплинути на якість. Обріжте до рекомендованного."
+"Розмір зображення більше за рекомендоване 'recommended pixel-size'. Може вплинути на якість відображення на сайті."
 - The Admin cannot publish a new image until the required cropping action is completed
 
 **Relaunching the Cropper**
