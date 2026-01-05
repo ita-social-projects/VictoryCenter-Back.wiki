@@ -26,6 +26,7 @@ By adjusting the crop area before saving, the admin can avoid stretched, cut-off
 - No cropped image is saved in the system.
 - The system displays the warning message (matching mock-up):
 "Зображення завелике. Це може вплинути на якість. Обріжте до рекомендованного."
+- The Admin cannot publish a new image until the required cropping action is completed
 
 **Relaunching the Cropper**
 
