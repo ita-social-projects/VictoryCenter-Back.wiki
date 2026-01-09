@@ -13,11 +13,14 @@ The cropper allows the admin to control which part of an uploaded image will be 
 ### 2. Cropper Behavior
 
 2.1 When the admin uploads an image larger than the designed display area, the system applies crop to the uploaded image.
+
 2.2 Admin clicks on the Crop icon that is visible on a hover state in the image space and the system opens the modal crop marching mock-up
+
 2.3 The modal window displays:
 - The full uploaded image
 - A fixed-size crop frame matching the designed pixel-size display area
 - The crop frame is movable within the uploaded image, allowing the admin to select which part of the image will be displayed after cropping
+
 2.4 Modal window buttons:
 
 - Відмінити
