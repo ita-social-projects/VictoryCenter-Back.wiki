@@ -8,11 +8,11 @@ The cropper allows the admin to control which part of an uploaded image will be 
 
 1.2 The system must enforce file size validation: uploaded images must not exceed 5 MB.
 
-1.3 If the uploaded image is smaller than the designed frame, or have different dimension than the designed frame space it is scaled to fully fill the frame, and any resulting quality loss is the admin’s responsibility.
+1.3 If the uploaded image is smaller than the designed frame, or have different dimension than the designed frame space is,  it is scaled to fully fill the frame, and any resulting quality loss is the admin’s responsibility.
 
 ### 2. Cropper Behavior
 
-2.1 When the admin uploads an image larger than the designed display area, the system allows to crop the uploaded image.
+2.1 When the admin uploads an image larger than the designed display area, the system applies crop to the uploaded image.
 2.2 Admin clicks on the Crop icon that is visible on a hover state in the image space and the system opens the modal crop marching mock-up
 2.3 The modal window displays:
 - The full uploaded image
