@@ -33,6 +33,7 @@ The cropper allows the admin to control which part of an uploaded image will be 
 - The system crops the image according to the selected frame.
 - The cropped image is uploaded into the media icon.
 - The cropper modal window closes
+
 3.2 If the admin clicks Відмінити or the X button:
 - The modal window closes.
 - The system uploads the full (uncropped) original image to the media icon.
