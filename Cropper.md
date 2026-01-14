@@ -44,4 +44,5 @@ The cropper allows the admin to control which part of an uploaded image will be 
 ### 4. Relaunching the Cropper
 
 4.1 After the image is uploaded (cropped or not), the admin can reopen the cropper by hovering over the media icon and clicking the "Cropper" icon.
+
 4.2 Relaunching opens the same modal with the cropper and initial size uploaded image presented, allowing the admin to repeat the process.
