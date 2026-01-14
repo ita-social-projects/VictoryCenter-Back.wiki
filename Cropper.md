@@ -38,6 +38,7 @@ The cropper allows the admin to control which part of an uploaded image will be 
 - The modal window closes.
 - The system uploads the full (uncropped) original image to the media icon.
 - No cropped image is saved in the system.
+
 3.3 The Admin can publish an uncropped image
 
 ### 4. Relaunching the Cropper
