@@ -53,5 +53,5 @@ _A team member profile includes:_
 
 - English (ENG) translation for the English website version
 
-# # Validation rules 
-## ## General / Global Validation Rules
+# Validation rules 
+## General / Global Validation Rules
