@@ -53,6 +53,5 @@ _A team member profile includes:_
 
 - English (ENG) translation for the English website version
 
-_**Future enhancements (Out of Scope)**_
-
-https://github.com/ita-social-projects/VictoryCenter-Back/wiki/1.5-Out-of-Scope#1-team-member-category-management
+# # Validation rules 
+## ## General / Global Validation Rules
