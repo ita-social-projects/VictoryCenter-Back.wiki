@@ -4,11 +4,11 @@ The cropper allows the admin to control which part of an uploaded image will be 
 
 ### 1. Image Upload Rules
 
-1.1 There is no minimum allowed image size in pixels.
+1.1 There is a minimum allowed image size in pixels = the designed pixel-size frame for images on visitor interface
 
 1.2 The system must enforce file size validation: uploaded images must not exceed 5 MB.
 
-1.3 If the uploaded image is smaller than the designed frame, or have different aspect ratio than the designed frame space is,  it is scaled to fully fill the frame, and any resulting quality loss is the admin’s responsibility.
+1.3 The system must enforce file format validation: uploaded images must be JPEG, JPG, PNG or WEBp
 
 ### 2. Cropper Behavior
 
