@@ -23,18 +23,18 @@ The cropper allows the admin to control which part of an uploaded image will be 
 
 2.4 Modal window buttons:
 
-- Відмінити
-- Зберегти
+- Так
+- Ні
 - X (close)
 
 ### 3. Cropping Actions
 
-3.1. If the admin clicks Зберегти:
+3.1. If the admin clicks Так:
 - The system crops the image according to the selected frame.
 - The cropped image is uploaded into the media icon.
 - The cropper modal window closes
 
-3.2 If the admin clicks Відмінити or the X button:
+3.2 If the admin clicks Ні or the X button:
 - The modal window closes.
 - The system uploads the full (uncropped) original image to the media icon.
 - No cropped image is saved in the system.
