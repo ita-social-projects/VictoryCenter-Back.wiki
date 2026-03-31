@@ -47,12 +47,3 @@ The cropper allows the admin to control which part of an uploaded image will be 
 
 4.2 Relaunching opens the same modal with the cropper and initial size uploaded image presented, allowing the admin to repeat the process.
 
-## Space management
-
-The system shouldn't treat spaces entered before text input fields as valid characters
-The system should trim (automatically remove) spaces at the start and the end of a value
-The system shall normalize spaces by trimming ends and converting consecutive spaces into a single space when saving data
-The system should normalize spaces by converting consecutive spaces into a single space in real time during input
-Fields containing only spaces should be treated as empty
-The system should display a live character counter showing the number of characters used out of the allowed limit
-If at least one field is changed and validation rules passed successfully, the button 'Опублікувати' becomes enabled
