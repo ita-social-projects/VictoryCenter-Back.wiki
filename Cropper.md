@@ -6,7 +6,7 @@ The cropper allows the admin to control which part of an uploaded image will be 
 
 1.1 There is a minimum allowed image size in pixels = the designed pixel-size frame for images on visitor interface
 
-1.2 If the pixel-size of an image is lesser or has different dimension than the size of designed display area, the system should not upload the image
+1.2 If the pixel-size of an image is lesser or has different dimension than the size of designed display area, the system should not upload the image and display the error message 'Розмір зображення менший за рекомендований'
 
 1.3 The system must enforce file size validation: uploaded images must not exceed 5 MB.
 
