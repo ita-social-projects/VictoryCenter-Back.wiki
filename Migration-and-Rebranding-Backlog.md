@@ -139,17 +139,79 @@ The following items are proposed additions, not part of the 43–56 day function
 
 Known subtotal including preliminary deployment estimate: **46.5–62 developer-days**, excluding all TBD items. This is not a complete migration estimate. Avoid double-counting deployment checks and final regression work.
 
-## 5. Proposed delivery sequence
+## 5. Blocker-aware prioritisation and delivery sequence
+
+**Current blocker:** Figma access is unavailable. Visual implementation requires both access and approved designs. Existing UI patterns may be reused for non-visual functional changes, including administrative interfaces, subject to team confirmation.
+
+| Priority | Meaning |
+|---|---|
+| P0 | Resolve blockers and scope decisions |
+| P1 | Design-independent work; start once functional prerequisites are met |
+| P2 | Partially blocked; split into independent technical and visual work |
+| P3 | Blocked by design approval |
+| Later | Release-dependent work |
+
+### 5.1 Functional priorities
+
+| ID | Work item | Priority | Status / prerequisite | Dev-days |
+|---|---|---|---|---:|
+| RB-04 | Team hyperlinks | P1 | Start editor assessment; confirm estimate | 2–3 or 8 |
+| RB-05 | Events visibility | P1 | Ready; agree shared visibility contract | 2 |
+| RB-06 | Documents rename | P1 | Ready; reuse existing layout | 1–2 |
+| RB-07 | Programmes rename | P1 | Ready; confirm route contract | 3 |
+| RB-10 | Publications rename | P1 | Ready; confirm route contract | 2 |
+| RB-12 | Remove telephone | P1 | Confirm removal scope | 1 |
+| RB-09 | Chart titles | P1 | Customer must select A or B; approve wording | 2 or 8 |
+| RB-03 | History, research and infographic | P2 | Split technical and visual work | 10 |
+| RB-11 | Editable titles and media coverage | P2 | Split technical and visual work | 10 |
+| RB-01 | Fonts | P3 | Figma, approved fonts and licences | 3 |
+| RB-02 | Colours | P3 | Figma and approved palette | 3 |
+| RB-08 | Programme layout | P3 | Approved layout and responsive design | 4 |
+
+Design-independent scope: **13–26 dev-days**, including tasks awaiting functional decisions. Partially blocked parent items: **20 dev-days**. Fully design-blocked items: **10 dev-days**. Total remains **43–56 dev-days**. The ready portion of partially blocked items is not separately estimated.
+
+### 5.2 Split partially blocked items
+
+| Subtask | Work | Status / dependency |
+|---|---|---|
+| RB-03.1 | Shared visibility mechanism | Agree contract with RB-05; count shared implementation once |
+| RB-03.2 | Research model and API | Confirm research fields and placement semantics |
+| RB-03.3 | Research admin management | After RB-03.2; reuse existing UI |
+| RB-03.4 | Public History integration | Design blocked; RB-07 |
+| RB-03.5 | Infographic redesign | Design and data requirements blocked |
+| RB-03.6 | Public research section | Design blocked; RB-03.2 |
+| RB-11.1 | Dynamic block title management | Confirm scope; coordinate RB-09 option B |
+| RB-11.2 | Media coverage model and API | Ready for technical design |
+| RB-11.3 | Media coverage admin management | After RB-11.2; reuse existing UI |
+| RB-11.4 | Public media coverage block | Design blocked; RB-11.2 |
+
+Subtask estimates must be allocated by the team within the parent estimates, not added to them. Admin work is assumed to reuse existing UI conventions. If the customer requires an admin redesign, reclassify the affected work.
+
+### 5.3 Migration priorities
+
+| ID | Priority | Status / prerequisite |
+|---|---|---|
+| MG-01 | P0 | Customer hosting and domain decision |
+| MG-03 | P0 | Start data isolation and migration analysis |
+| MG-04 | P1 | Customer payment credentials and decision |
+| MG-05 | P1 | After MG-01 and MG-03 design |
+| MG-02 | P3 | Visual asset audit partially blocked; inventory existing references now |
+| MG-06 | Later | Approved content and relevant functionality |
+| MG-07 | Later | Integrated staging and completed adaptation |
+| MG-08 | Later | Content and regression checks complete |
+| MG-09 | Later | UAT acceptance |
+
+### 5.4 Revised delivery sequence
 
 | Phase | Work | Exit condition |
 |---|---|---|
-| 0. Scope and design | Customer decisions, editor assessment, shared visibility/title design, hosting and data policy | Requirements and estimates approved |
-| 1. Branding and terminology | RB-01, RB-02, RB-06, RB-07, RB-10, RB-12; MG-02 | Approved visual and naming baseline |
-| 2. Functional adaptation | RB-03, RB-04, RB-05, RB-08, RB-09, RB-11 | Feature acceptance criteria met |
-| 3. Migration preparation | MG-01, MG-03, MG-04, MG-05, MG-06 | Independent staging instance ready with approved content |
-| 4. Release and handover | MG-07, MG-08, MG-09 | Customer acceptance and operational ownership confirmed |
+| 0. Unblock | Obtain Figma access and approved designs; resolve customer decisions; assess editor, visibility and title contracts | Independent work scoped; visual approval tracked separately |
+| 1. Design-independent delivery | RB-04, RB-05, RB-06, RB-07, RB-10, RB-12; RB-09 after decision; eligible RB-03/RB-11 subtasks | Functional acceptance for independent work |
+| 2. Parallel migration preparation | MG-01, MG-03, MG-04, MG-05 when prerequisites are met | Independent staging infrastructure ready |
+| 3. Visual adaptation | RB-01, RB-02, RB-08, remaining RB-03/RB-11, visual MG-02 | Approved designs implemented and verified |
+| 4. Release and handover | MG-06 through MG-09 | Customer acceptance and operational ownership confirmed |
 
-Infrastructure preparation can start in parallel with functional development after the hosting and data decisions. Shared visibility and title designs should precede dependent implementation. Calendar dates and per-person allocation remain TBD until team capacity and FE/BE availability are confirmed.
+Phases 0–2 may overlap. Figma is not a gate for design-independent implementation. Do not assign blocked visual issues to active sprint capacity until designs are approved. Dates and allocations remain TBD.
 
 ## 6. Decisions required from the customer
 
@@ -171,3 +233,4 @@ Each item has approved acceptance criteria, reviewed code, appropriate automated
 ## 8. Planning notes
 
 The backlog is based on the supplied customer request table and team estimates. Proposed ownership, dependencies, migration tasks and acceptance criteria are planning assumptions, not verified repository findings. The team should confirm them before sprint allocation. No final delivery date or commercial commitment is established by this draft.
+
